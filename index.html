@@ -18,8 +18,11 @@
             padding: 80px 24px;
         }
         h1 { font-size: 2rem; margin-bottom: 8px; }
-        .subtitle { color: #6e6e73; margin-bottom: 48px; }
+        .subtitle { color: #6e6e73; margin-bottom: 64px; }
+        .intro { color: #6e6e73; margin-bottom: 16px; max-width: 460px; }
         h2 { font-size: 1.1rem; color: #6e6e73; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 16px; }
+        a { color: #0071e3; text-decoration: none; }
+        .apps { display: flex; flex-direction: column; gap: 12px; }
         .app-card {
             display: block;
             padding: 20px;
@@ -33,18 +36,28 @@
         .app-card:hover { border-color: #0071e3; }
         .app-name { font-weight: 600; font-size: 1.1rem; }
         .app-desc { color: #6e6e73; font-size: 0.95rem; margin-top: 4px; }
+        .footer { margin-top: 48px; color: #6e6e73; font-size: 0.95rem; }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Jorge Lee</h1>
         <p class="subtitle">Software Engineer</p>
+        <p class="intro">A few iOS apps I build for fun and personal use — side projects, not my day job.</p>
 
         <h2>Apps</h2>
-        <a href="/watchnihongo" class="app-card">
-            <div class="app-name">WatchNihongo</div>
-            <div class="app-desc">Japanese flashcards on your Apple Watch</div>
-        </a>
+        <div class="apps">
+            <a href="https://watchnihongo.jrglee.dev" class="app-card">
+                <div class="app-name">WatchNihongo</div>
+                <div class="app-desc">Japanese flashcards for Apple Watch</div>
+            </a>
+            <a href="https://notefall.jrglee.dev" class="app-card">
+                <div class="app-name">Notefall</div>
+                <div class="app-desc">A falling-note piano practice room for iOS</div>
+            </a>
+        </div>
+
+        <p class="footer">For professional inquiries, find me on <a href="https://www.linkedin.com/in/jorgelee84/">LinkedIn</a>.</p>
     </div>
 </body>
 </html>
